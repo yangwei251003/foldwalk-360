@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+*.part.mp4
+*.log
+.DS_Store
+Thumbs.db
